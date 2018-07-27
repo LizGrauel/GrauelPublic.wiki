@@ -14,7 +14,7 @@ Each Master Project's test case suite is organized using a simple hierarchy. Thi
 ### TEST CASE SECTIONS 
 When a new feature or functionality is being coded for the product, the QA Lead and Product Manager will determine where new test cases are required and will update the sections and subsections of the master test suite to keep the cases organized. Here's how parent sections are created and managed:
 1. Select the **MASTER PROJECT** to be updated (every product change will affect both desktop and mobile so both projects will need to be updated. If functionality and UI matches between views, the same test case can be used in both)
-2. Click on the **TEST CASES** tab and view the [organizational hierarchy on the right side of the page|https://jmp.sh/QxflwTn] to determine whether the existing sections apply to the new feature or function.
+2. Click on the **TEST CASES** tab and view the [organizational hierarchy on the right side of the page](https://jmp.sh/QxflwTn) to determine whether the existing sections apply to the new feature or function.
 3. If _no existing sections apply to the feature_, click **[Add Section](https://jmp.sh/4twj2vw)** and enter a new section name
 4. If an existing section will work for the feature, no action is needed
 ### TEST CASE SUBSECTIONS
@@ -38,7 +38,7 @@ All existing test cases can be edited and updated by selecting the icon in Step 
 ### TEST CASE CONTENT RULES
 It is very important that test cases be explicit and carefully defined. A [good test case](https://gci.testrail.io/index.php?/cases/view/42&group_by=cases:section_id&group_order=asc&group_id=50) will cover a single piece of functionality and give the tester a clear set of actions to complete with corresponding definitions of success for each action in the case.
 
-* *TITLE:** The title of a test case should be the high level description of the case to be tested. This should be a simple statement of the use case- as a rule, if you are typing a title that requires punctuation you should stop and break the use case down into multiple cases
+* **TITLE:** The title of a test case should be the high level description of the case to be tested. This should be a simple statement of the use case- as a rule, if you are typing a title that requires punctuation you should stop and break the use case down into multiple cases
 * **PRECONDITIONS:** This section of a test case is only used if there are preconditions required for the case to be executed. An example of this would be "User is Logged In" 
 * **STEPS:** Step by step instructions for executing the test. This needs to be a very specific clickpath, and written so that a person with absolutely no experience with the product can complete the action without asking questions.
 * **EXPECTED RESULT:** This is the success criteria. The expected result is the intended functionality and behavior of each test step.
