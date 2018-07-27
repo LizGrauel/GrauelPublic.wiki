@@ -40,5 +40,5 @@ It is very important that test cases be explicit and carefully defined. A [good 
 
 * *TITLE:** The title of a test case should be the high level description of the case to be tested. This should be a simple statement of the use case- as a rule, if you are typing a title that requires punctuation you should stop and break the use case down into multiple cases
 * **PRECONDITIONS:** This section of a test case is only used if there are preconditions required for the case to be executed. An example of this would be "User is Logged In" 
-* **STEPS:* Step by step instructions for executing the test. This needs to be a very specific clickpath, and written so that a person with absolutely no experience with the product can complete the action without asking questions.
+* **STEPS:** Step by step instructions for executing the test. This needs to be a very specific clickpath, and written so that a person with absolutely no experience with the product can complete the action without asking questions.
 * **EXPECTED RESULT:** This is the success criteria. The expected result is the intended functionality and behavior of each test step.
